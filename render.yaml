@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: shortforge-v3
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: PROVIDER_A_URL
+        sync: false
+      - key: PROVIDER_A_KEY
+        sync: false
+      - key: PROVIDER_B_URL
+        sync: false
+      - key: PROVIDER_B_KEY
+        sync: false
+      - key: SELF_HOSTED_URL
+        sync: false
+      - key: SELF_HOSTED_KEY
+        sync: false
